@@ -2,12 +2,12 @@
   "ALUC_20261217_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 5,
     "open_count": 0,
-    "last_checked": "2026-12-05 03:04:54"
+    "last_checked": "2026-12-05 11:44:22"
   },
   "ALUC_20261218_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 2,
     "open_count": 0,
-    "last_checked": "2026-12-04 21:35:48"
+    "last_checked": "2026-12-05 11:48:23"
   },
   "ALUC_20261219_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 2,
@@ -22,7 +22,7 @@
   "ACAS_20261217_Avengers: Doomsday (MS - Infinity Vision 2D) - English": {
     "total_shows": 5,
     "open_count": 0,
-    "last_checked": "2026-12-04 01:12:26"
+    "last_checked": "2026-12-05 11:48:23"
   },
   "ACAS_20261218_Avengers: Doomsday (MS - Infinity Vision 2D) - English": {
     "total_shows": 3,
@@ -32,7 +32,7 @@
   "ACAS_20261219_Avengers: Doomsday (MS - Infinity Vision 2D) - English": {
     "total_shows": 3,
     "open_count": 3,
-    "last_checked": "2026-12-04 01:13:28"
+    "last_checked": "2026-12-05 11:45:22"
   },
   "ACAS_20261220_Avengers: Doomsday (MS - Infinity Vision 2D) - English": {
     "total_shows": 3,
@@ -42,12 +42,12 @@
   "ALUC_20261217_Avengers: Doomsday (MS - Infinity Vision 2D)(Telugu) - Telugu": {
     "total_shows": 1,
     "open_count": 0,
-    "last_checked": "2026-12-05 03:04:54"
+    "last_checked": "2026-12-05 11:44:22"
   },
   "ALUC_20261218_Avengers: Doomsday (MS - Infinity Vision 2D)(Telugu) - Telugu": {
     "total_shows": 1,
     "open_count": 1,
-    "last_checked": "2026-12-04 21:35:48"
+    "last_checked": "2026-12-05 11:48:23"
   },
   "ALUC_20261219_Avengers: Doomsday (MS - Infinity Vision 2D)(Telugu) - Telugu": {
     "total_shows": 1,
@@ -58,5 +58,20 @@
     "total_shows": 1,
     "open_count": 1,
     "last_checked": "2026-12-04 13:36:20"
+  },
+  "ACAS_20261217_Avengers: Doomsday (3D) - English": {
+    "total_shows": 2,
+    "open_count": 2,
+    "last_checked": "2026-12-05 11:48:23"
+  },
+  "ACAS_20261217_Avengers: Doomsday (Telugu) - Telugu": {
+    "total_shows": 2,
+    "open_count": 2,
+    "last_checked": "2026-12-05 11:48:23"
+  },
+  "ACAS_20261217_Avengers: Doomsday - English": {
+    "total_shows": 1,
+    "open_count": 1,
+    "last_checked": "2026-12-05 11:48:23"
   }
 }
