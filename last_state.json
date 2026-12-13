@@ -1,117 +1,37 @@
 {
-  "ALUC_20261217_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
+  "_active_alarms": {},
+  "PRHN_20261217_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 5,
     "open_count": 0,
-    "last_checked": "2026-12-12 03:22:17"
+    "open_times": [],
+    "last_checked": "2026-12-13 22:27:05"
   },
-  "ALUC_20261218_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
-    "total_shows": 2,
-    "open_count": 0,
-    "last_checked": "2026-12-13 07:46:43"
-  },
-  "ALUC_20261219_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
-    "total_shows": 2,
-    "open_count": 0,
-    "last_checked": "2026-12-12 18:37:02"
-  },
-  "ALUC_20261220_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
-    "total_shows": 2,
-    "open_count": 0,
-    "last_checked": "2026-12-10 04:41:31"
-  },
-  "ACAS_20261217_Avengers: Doomsday (MS - Infinity Vision 2D) - English": {
-    "total_shows": 5,
-    "open_count": 0,
-    "last_checked": "2026-12-12 03:21:16"
-  },
-  "ACAS_20261218_Avengers: Doomsday (MS - Infinity Vision 2D) - English": {
+  "PRHN_20261218_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 3,
     "open_count": 2,
-    "last_checked": "2026-12-12 18:37:02"
+    "open_times": [
+      "02:15 PM|SCREEN 6",
+      "08:30 PM|SCREEN 6"
+    ],
+    "last_checked": "2026-12-13 22:26:55"
   },
-  "ACAS_20261219_Avengers: Doomsday (MS - Infinity Vision 2D) - English": {
+  "PRHN_20261219_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 3,
-    "open_count": 3,
-    "last_checked": "2026-12-10 04:41:31"
+    "open_count": 2,
+    "open_times": [
+      "02:15 PM|SCREEN 6",
+      "08:30 PM|SCREEN 6"
+    ],
+    "last_checked": "2026-12-13 22:27:05"
   },
-  "ACAS_20261220_Avengers: Doomsday (MS - Infinity Vision 2D) - English": {
+  "PRHN_20261220_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 3,
-    "open_count": 1,
-    "last_checked": "2026-12-12 18:34:01"
-  },
-  "ALUC_20261217_Avengers: Doomsday (MS - Infinity Vision 2D)(Telugu) - Telugu": {
-    "total_shows": 1,
-    "open_count": 0,
-    "last_checked": "2026-12-12 03:22:17"
-  },
-  "ALUC_20261218_Avengers: Doomsday (MS - Infinity Vision 2D)(Telugu) - Telugu": {
-    "total_shows": 1,
-    "open_count": 1,
-    "last_checked": "2026-12-13 07:46:43"
-  },
-  "ALUC_20261219_Avengers: Doomsday (MS - Infinity Vision 2D)(Telugu) - Telugu": {
-    "total_shows": 1,
-    "open_count": 1,
-    "last_checked": "2026-12-12 18:37:02"
-  },
-  "ALUC_20261220_Avengers: Doomsday (MS - Infinity Vision 2D)(Telugu) - Telugu": {
-    "total_shows": 1,
-    "open_count": 1,
-    "last_checked": "2026-12-10 04:41:31"
-  },
-  "ACAS_20261217_Avengers: Doomsday (3D) - English": {
-    "total_shows": 2,
     "open_count": 2,
-    "last_checked": "2026-12-12 03:21:16"
+    "open_times": [
+      "02:15 PM|SCREEN 6",
+      "08:30 PM|SCREEN 6"
+    ],
+    "last_checked": "2026-12-13 22:27:05"
   },
-  "ACAS_20261217_Avengers: Doomsday (Telugu) - Telugu": {
-    "total_shows": 3,
-    "open_count": 3,
-    "last_checked": "2026-12-12 03:21:16"
-  },
-  "ACAS_20261217_Avengers: Doomsday - English": {
-    "total_shows": 1,
-    "open_count": 1,
-    "last_checked": "2026-12-12 03:21:16"
-  },
-  "ACAS_20261218_Avengers: Doomsday (Telugu) - Telugu": {
-    "total_shows": 2,
-    "open_count": 2,
-    "last_checked": "2026-12-12 18:37:02"
-  },
-  "ACAS_20261218_Avengers: Doomsday - English": {
-    "total_shows": 1,
-    "open_count": 1,
-    "last_checked": "2026-12-12 18:37:02"
-  },
-  "ACAS_20261220_Avengers: Doomsday (Telugu) - Telugu": {
-    "total_shows": 2,
-    "open_count": 2,
-    "last_checked": "2026-12-12 18:34:01"
-  },
-  "ACAS_20261220_Avengers: Doomsday - English": {
-    "total_shows": 1,
-    "open_count": 1,
-    "last_checked": "2026-12-12 18:34:01"
-  },
-  "ACAS_20261219_Avengers: Doomsday (Telugu) - Telugu": {
-    "total_shows": 2,
-    "open_count": 2,
-    "last_checked": "2026-12-10 04:41:31"
-  },
-  "ACAS_20261219_Avengers: Doomsday - English": {
-    "total_shows": 1,
-    "open_count": 1,
-    "last_checked": "2026-12-10 04:41:31"
-  },
-  "ACAS_20261220_Avengers: Doomsday (3D) - English": {
-    "total_shows": 2,
-    "open_count": 2,
-    "last_checked": "2026-12-12 18:34:01"
-  },
-  "ACAS_20261218_Avengers: Doomsday (3D) - English": {
-    "total_shows": 2,
-    "open_count": 2,
-    "last_checked": "2026-12-12 18:37:02"
-  }
+  "_telegram_offset": 1
 }

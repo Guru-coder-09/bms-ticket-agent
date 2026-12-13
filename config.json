@@ -11,15 +11,28 @@
       "name": "ALLU Cinemas: Kokapet",
       "code": "ALUC",
       "slug": "allu-cinemas-kokapet",
-      "preferred_screen": "DOLBY CINEMA",
+      "preferred_screen": "SCREEN 1 (DOLBY CINEMA)",
+      "screen_match_keywords": [
+        "SCREEN 1",
+        "DOLBY CINEMA",
+        "DOLBY VISION"
+      ],
+      "exclude_keywords": [],
       "is_primary": true
     },
     {
-      "name": "AAA Cinemas: Ameerpet",
-      "code": "ACAS",
-      "slug": "aaa-cinemas-ameerpet",
-      "preferred_screen": "SCREEN 1 (ATMOS)",
-      "is_primary": false
+      "name": "Prasads Multiplex: Hyderabad",
+      "code": "PRHN",
+      "slug": "prasads-multiplex-hyderabad",
+      "preferred_screen": "SCREEN 6 (PCX)",
+      "screen_match_keywords": [
+        "SCREEN 6",
+        "PCX SCREEN"
+      ],
+      "exclude_keywords": [
+        "BARCO"
+      ],
+      "is_primary": true
     }
   ],
   "target_dates": [
@@ -30,11 +43,18 @@
   ],
   "preferred_keywords": [
     "DOLBY CINEMA",
-    "DOLBY",
-    "ATMOS",
+    "DOLBY VISION",
     "SCREEN 1",
-    "SCREEN 2"
+    "SCREEN 6",
+    "PCX"
   ],
+  "alert_settings": {
+    "scream_burst_count": 4,
+    "scream_burst_delay_seconds": 2,
+    "repeat_interval_seconds": 120,
+    "max_repeat_alerts": 15,
+    "local_pc_alarm": true
+  },
   "check_interval_minutes": 1,
   "check_interval_seconds": 60
 }
