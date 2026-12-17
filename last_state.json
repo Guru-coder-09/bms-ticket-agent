@@ -2,14 +2,14 @@
   "_active_alarms": {
     "ALUC_20261218_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
       "triggered_at_epoch": 1797321597,
-      "last_ping_epoch": 1797537270,
-      "ping_count": 5,
+      "last_ping_epoch": 1797548957,
+      "ping_count": 6,
       "acknowledged": false
     },
     "ALUC_20261220_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
       "triggered_at_epoch": 1797391552,
-      "last_ping_epoch": 1797537027,
-      "ping_count": 4,
+      "last_ping_epoch": 1797549140,
+      "ping_count": 5,
       "acknowledged": false
     },
     "PRHN_20261219_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
@@ -20,16 +20,24 @@
     },
     "PRHN_20261220_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
       "triggered_at_epoch": 1797521287,
-      "last_ping_epoch": 1797521287,
+      "last_ping_epoch": 1797549079,
+      "ping_count": 2,
+      "acknowledged": false
+    },
+    "PRHN_20261217_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
+      "triggered_at_epoch": 1797549018,
+      "last_ping_epoch": 1797549018,
       "ping_count": 1,
       "acknowledged": false
     }
   },
   "PRHN_20261217_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
-    "total_shows": 1,
-    "open_count": 0,
-    "open_times": [],
-    "last_checked": "2026-12-17 15:29:09"
+    "total_shows": 3,
+    "open_count": 1,
+    "open_times": [
+      "02:15 PM|SCREEN 6"
+    ],
+    "last_checked": "2026-12-17 23:10:18"
   },
   "PRHN_20261218_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 3,
@@ -37,7 +45,7 @@
     "open_times": [
       "02:15 PM|SCREEN 6"
     ],
-    "last_checked": "2026-12-17 19:50:27"
+    "last_checked": "2026-12-17 23:10:18"
   },
   "PRHN_20261219_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 3,
@@ -50,13 +58,12 @@
   },
   "PRHN_20261220_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
     "total_shows": 3,
-    "open_count": 3,
+    "open_count": 2,
     "open_times": [
       "02:15 PM|SCREEN 6",
-      "08:00 AM|SCREEN 6",
       "08:30 PM|SCREEN 6"
     ],
-    "last_checked": "2026-12-17 15:29:09"
+    "last_checked": "2026-12-17 23:12:20"
   },
   "_telegram_offset": 1,
   "ALUC_20261217_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
@@ -69,7 +76,7 @@
     "total_shows": 3,
     "open_count": 0,
     "open_times": [],
-    "last_checked": "2026-12-17 15:29:09"
+    "last_checked": "2026-12-17 23:11:19"
   },
   "ALUC_20261218_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
     "total_shows": 3,
@@ -77,16 +84,15 @@
     "open_times": [
       "09:30 AM|SCREEN 1"
     ],
-    "last_checked": "2026-12-17 19:54:30"
+    "last_checked": "2026-12-17 23:09:17"
   },
   "ALUC_20261220_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
     "total_shows": 3,
-    "open_count": 3,
+    "open_count": 2,
     "open_times": [
       "04:20 PM|SCREEN 1",
-      "07:45 PM|SCREEN 1",
       "09:30 AM|SCREEN 1"
     ],
-    "last_checked": "2026-12-17 19:50:27"
+    "last_checked": "2026-12-17 23:13:21"
   }
 }
