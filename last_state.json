@@ -20,8 +20,8 @@
     },
     "ALUC_20261217_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
       "triggered_at_epoch": 1798242525,
-      "last_ping_epoch": 1798242525,
-      "ping_count": 1,
+      "last_ping_epoch": 1798255780,
+      "ping_count": 2,
       "acknowledged": false
     },
     "PRHN_20261218_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
@@ -95,7 +95,7 @@
       "09:30 AM|SCREEN 1",
       "12:50 PM|SCREEN 1"
     ],
-    "last_checked": "2026-12-25 23:48:45"
+    "last_checked": "2026-12-26 03:29:40"
   },
   "ALUC_20261219_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
     "total_shows": 3,
