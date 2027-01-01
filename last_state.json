@@ -1,14 +1,14 @@
 {
   "_active_alarms": {
     "ALUC_20261220_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
-      "triggered_at_epoch": 1798583089,
-      "last_ping_epoch": 1798583212,
-      "ping_count": 2,
+      "triggered_at_epoch": 1798776016,
+      "last_ping_epoch": 1798776016,
+      "ping_count": 1,
       "acknowledged": false
     },
     "PRHN_20261220_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
-      "triggered_at_epoch": 1798671199,
-      "last_ping_epoch": 1798671199,
+      "triggered_at_epoch": 1798776198,
+      "last_ping_epoch": 1798776198,
       "ping_count": 1,
       "acknowledged": false
     },
@@ -31,9 +31,9 @@
       "acknowledged": false
     },
     "ALUC_20261219_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
-      "triggered_at_epoch": 1798671261,
-      "last_ping_epoch": 1798671261,
-      "ping_count": 1,
+      "triggered_at_epoch": 1798776077,
+      "last_ping_epoch": 1798776198,
+      "ping_count": 2,
       "acknowledged": false
     },
     "PRHN_20261219_Avengers: Doomsday (MS-Infinity Vsn 3D) - English": {
@@ -79,9 +79,9 @@
     "total_shows": 1,
     "open_count": 1,
     "open_times": [
-      "11:15 AM|SCREEN 6"
+      "05:30 PM|SCREEN 6"
     ],
-    "last_checked": "2026-12-30 22:53:19"
+    "last_checked": "2027-01-01 04:03:18"
   },
   "_telegram_offset": 1,
   "ALUC_20261217_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
@@ -97,9 +97,9 @@
     "open_count": 2,
     "open_times": [
       "10:00 AM|SCREEN 1",
-      "10:30 PM|SCREEN 1"
+      "10:25 PM|SCREEN 1"
     ],
-    "last_checked": "2026-12-30 22:54:21"
+    "last_checked": "2027-01-01 04:03:18"
   },
   "ALUC_20261218_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
     "total_shows": 3,
@@ -112,13 +112,12 @@
     "last_checked": "2026-12-30 02:53:47"
   },
   "ALUC_20261220_Avengers: Doomsday (DOLBY CINEMA 3D) - English": {
-    "total_shows": 3,
-    "open_count": 3,
+    "total_shows": 2,
+    "open_count": 2,
     "open_times": [
-      "01:10 PM|SCREEN 1",
-      "07:50 PM|SCREEN 1",
-      "10:00 AM|SCREEN 1"
+      "10:00 AM|SCREEN 1",
+      "10:25 PM|SCREEN 1"
     ],
-    "last_checked": "2026-12-29 22:26:52"
+    "last_checked": "2027-01-01 04:00:16"
   }
 }
